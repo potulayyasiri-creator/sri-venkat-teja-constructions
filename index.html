@@ -1,0 +1,37 @@
+<!doctype html>
+<html lang="te">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Sri Venkat Teja Constructions</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header><div class="brand">Sri Venkat Teja Constructions</div><span>Construction Management</span></header>
+  <main>
+    <section id="login" class="panel">
+      <h1>Login / లాగిన్</h1>
+      <p>మీ Firebase Authentication email మరియు password ఉపయోగించండి.</p>
+      <label>Email <input id="email" type="email" autocomplete="username" required></label>
+      <label>Password <input id="password" type="password" autocomplete="current-password" required></label>
+      <button id="loginBtn">Login</button>
+      <p id="loginMessage" class="message" role="status"></p>
+    </section>
+    <section id="dashboard" class="panel hidden">
+      <div class="dashhead"><div><h1>Dashboard</h1><p id="welcome"></p></div><button id="logoutBtn" class="secondary">Logout</button></div>
+      <h2>మీ పనుల విభాగాలు</h2>
+      <div class="grid">
+        <article><h3>Bandi 1–7</h3><p>బండి వివరాలు మరియు రికార్డులు</p></article>
+        <article><h3>Sites & Measurements</h3><p>Site, borewell, hole-wise measurements</p></article>
+        <article><h3>Workers & Attendance</h3><p>నెలవారీ హాజరు</p></article>
+        <article><h3>Salary & Advances</h3><p>జీతాలు మరియు అడ్వాన్సులు</p></article>
+        <article><h3>Daily Expenses</h3><p>రోజువారీ ఖర్చులు</p></article>
+        <article><h3>Reports</h3><p>రిపోర్టులు</p></article>
+      </div>
+      <p class="notice">ఇవి ప్రారంభ డాష్‌బోర్డ్ విభాగాలు మాత్రమే. వీటి డేటా ఎంట్రీ, ఎడిట్, డిలీట్ మరియు రిపోర్ట్ ఫీచర్లు ఇంకా అభివృద్ధి చేయాలి.</p>
+    </section>
+  </main>
+  <footer>© Sri Venkat Teja Constructions</footer>
+  <script type="module" src="app.js"></script>
+</body>
+</html>
